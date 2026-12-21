@@ -1,0 +1,16 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# AI model weights
+*.pt
+
+# Training outputs
+runs/
+wandb/
+
+# Temporary files
+*.log
+.DS_Store

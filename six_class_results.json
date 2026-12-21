@@ -1,0 +1,57 @@
+{
+    "test_images": 18,
+    "ground_truth_objects": 17,
+    "accuracy_image_class_presence": 0.6666666666666666,
+    "precision": 0.08108108108108109,
+    "recall": 0.17647058823529413,
+    "f1_score": 0.11111111111111113,
+    "mAP50": 0.3441062911651147,
+    "mAP50_95": 0.1917929820576879,
+    "TP": 3,
+    "FP": 34,
+    "FN": 14,
+    "class_metrics": {
+        "Book": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 2,
+            "precision": 0.0,
+            "recall": 0.0
+        },
+        "Person": {
+            "TP": 0,
+            "FP": 30,
+            "FN": 0,
+            "precision": 0.0,
+            "recall": 0.0
+        },
+        "Pen": {
+            "TP": 0,
+            "FP": 0,
+            "FN": 5,
+            "precision": 0.0,
+            "recall": 0.0
+        },
+        "Laptop": {
+            "TP": 2,
+            "FP": 0,
+            "FN": 2,
+            "precision": 1.0,
+            "recall": 0.5
+        },
+        "Bag": {
+            "TP": 0,
+            "FP": 4,
+            "FN": 2,
+            "precision": 0.0,
+            "recall": 0.0
+        },
+        "Water Bottle": {
+            "TP": 1,
+            "FP": 0,
+            "FN": 3,
+            "precision": 1.0,
+            "recall": 0.25
+        }
+    }
+}

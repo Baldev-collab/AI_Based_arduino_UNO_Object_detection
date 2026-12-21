@@ -1,0 +1,243 @@
+Timestamp,Object,Confidence,Servo Angle (degrees),HC-SR04 Range (cm),Threat Level
+2026-10-29 20:43:15,person,0.929,104,32.0,MEDIUM
+2026-10-29 20:43:20,tie,0.592,49,Unavailable,UNKNOWN
+2026-10-29 20:43:20,person,0.929,59,44.0,LOW
+2026-10-29 20:43:21,cell phone,0.537,87,36.0,MEDIUM
+2026-10-29 20:43:25,person,0.775,124,18.0,HIGH
+2026-10-29 20:43:26,tie,0.507,106,5.0,HIGH
+2026-10-29 20:43:30,person,0.928,48,76.0,LOW
+2026-10-29 20:43:35,person,0.925,139,20.0,HIGH
+2026-10-29 20:43:41,person,0.928,66,42.0,LOW
+2026-10-29 20:43:48,person,0.933,84,17.0,HIGH
+2026-10-29 20:43:54,person,0.933,127,16.0,HIGH
+2026-10-29 20:43:59,tie,0.777,74,43.0,LOW
+2026-10-29 20:44:01,person,0.928,16,76.0,LOW
+2026-10-29 20:44:08,person,0.943,133,25.0,MEDIUM
+2026-10-29 20:44:14,person,0.926,80,42.0,LOW
+2026-10-29 20:44:21,person,0.928,62,Unavailable,UNKNOWN
+2026-10-30 08:58:33,person,0.92,Not calibrated,46.0 cm,90,LOW
+2026-10-30 08:58:36,person,0.929,Not calibrated,16.0 cm,153,HIGH
+2026-10-30 08:58:39,person,0.888,Not calibrated,50.0 cm,68,LOW
+2026-10-30 08:58:42,person,0.887,Not calibrated,Unknown,29,UNKNOWN
+2026-10-30 08:58:45,person,0.909,Not calibrated,49.0 cm,107,LOW
+2026-10-30 08:58:48,person,0.903,Not calibrated,64.0 cm,140,LOW
+2026-10-30 08:58:51,person,0.91,Not calibrated,269.0 cm,60,LOW
+2026-10-30 08:58:54,person,0.908,Not calibrated,Unknown,32,UNKNOWN
+2026-10-30 08:58:57,person,0.91,Not calibrated,49.0 cm,106,LOW
+2026-10-30 08:59:00,person,0.911,Not calibrated,65.0 cm,139,LOW
+2026-10-30 08:59:03,person,0.919,Not calibrated,271.0 cm,56,LOW
+2026-10-30 08:59:06,person,0.917,Not calibrated,Unknown,35,UNKNOWN
+2026-10-30 08:59:09,person,0.917,Not calibrated,50.0 cm,107,LOW
+2026-10-30 08:59:12,person,0.916,Not calibrated,16.0 cm,137,HIGH
+2026-10-30 08:59:15,person,0.911,Not calibrated,270.0 cm,53,LOW
+2026-10-30 08:59:18,person,0.917,Not calibrated,Unknown,38,UNKNOWN
+2026-10-30 08:59:21,person,0.858,Not calibrated,47.0 cm,113,LOW
+2026-10-30 08:59:24,person,0.921,Not calibrated,49.0 cm,130,LOW
+2026-10-30 08:59:27,person,0.925,Not calibrated,270.0 cm,49,LOW
+2026-10-30 08:59:30,person,0.921,Not calibrated,Unknown,42,UNKNOWN
+2026-10-30 08:59:33,person,0.913,Not calibrated,16.0 cm,120,HIGH
+2026-10-30 09:02:15,person,94.4%,Not calibrated,184.0,131,LOW
+2026-10-30 09:02:15,bed,61.4%,Not calibrated,50.0,124,LOW
+2026-10-30 09:02:16,cake,45.3%,Not calibrated,42.0,110,LOW
+2026-10-30 09:02:18,person,93.9%,Not calibrated,270.0,45,LOW
+2026-10-30 09:02:18,bed,56.0%,Not calibrated,Unavailable,40,UNKNOWN
+2026-10-30 09:02:21,cake,47.6%,Not calibrated,Unavailable,39,UNKNOWN
+2026-10-30 09:02:21,person,93.9%,Not calibrated,41.0,46,LOW
+2026-10-30 09:02:22,bed,59.5%,Not calibrated,40.0,61,MEDIUM
+2026-10-30 09:02:24,person,93.8%,Not calibrated,63.0,134,LOW
+2026-10-30 09:02:25,bed,61.2%,Not calibrated,65.0,147,LOW
+2026-10-30 09:02:27,person,93.8%,Not calibrated,50.0,113,LOW
+2026-10-30 09:02:28,cake,46.4%,Not calibrated,50.0,96,LOW
+2026-10-30 09:02:28,bed,45.7%,Not calibrated,50.0,96,LOW
+2026-10-30 09:02:30,person,94.0%,Not calibrated,Unavailable,33,UNKNOWN
+2026-10-30 09:02:31,bed,67.1%,Not calibrated,110.0,22,LOW
+2026-10-30 09:02:33,person,93.1%,Not calibrated,50.0,64,LOW
+2026-10-30 09:02:34,bed,78.6%,Not calibrated,50.0,83,LOW
+2026-10-30 09:02:34,cake,48.7%,Not calibrated,50.0,93,LOW
+2026-10-30 09:02:36,person,93.2%,Not calibrated,64.0,148,LOW
+2026-10-30 09:02:37,bed,55.8%,Not calibrated,16.0,159,HIGH
+2026-10-30 09:02:39,person,93.2%,Not calibrated,50.0,91,LOW
+2026-10-30 09:02:40,cake,48.6%,Not calibrated,53.0,86,LOW
+2026-10-30 09:02:40,bed,54.9%,Not calibrated,48.0,71,LOW
+2026-10-30 09:02:43,person,93.5%,Not calibrated,108.0,20,LOW
+2026-10-30 09:02:43,cake,45.6%,Not calibrated,108.0,16,LOW
+2026-10-30 09:02:43,bed,60.4%,Not calibrated,Unavailable,28,UNKNOWN
+2026-10-30 09:02:46,person,93.2%,Not calibrated,43.0,73,LOW
+2026-10-30 09:02:46,cake,53.6%,Not calibrated,43.0,92,LOW
+2026-10-30 09:02:47,bed,55.0%,Not calibrated,43.0,101,LOW
+2026-10-30 09:02:49,person,93.7%,Not calibrated,17.0,158,HIGH
+2026-10-30 09:02:49,cake,49.1%,Not calibrated,17.0,151,HIGH
+2026-10-30 09:02:50,bed,55.1%,Not calibrated,17.0,143,HIGH
+2026-10-30 09:02:52,person,93.7%,Not calibrated,42.0,87,LOW
+2026-10-30 09:02:52,cake,45.6%,Not calibrated,46.0,64,LOW
+2026-10-30 09:02:53,bed,66.4%,Not calibrated,270.0,57,LOW
+2026-10-30 09:02:55,person,93.4%,Not calibrated,108.0,18,LOW
+2026-10-30 09:02:55,cake,54.3%,Not calibrated,Unavailable,29,UNKNOWN
+2026-10-30 09:02:56,bed,60.9%,Not calibrated,Unavailable,38,UNKNOWN
+2026-10-30 09:02:58,person,93.3%,Not calibrated,50.0,77,LOW
+2026-10-30 09:02:59,cake,52.6%,Not calibrated,43.0,105,LOW
+2026-10-30 09:03:00,bed,45.6%,Not calibrated,57.0,131,LOW
+2026-10-30 09:03:01,person,93.7%,Not calibrated,17.0,163,HIGH
+2026-10-30 09:03:02,cake,47.0%,Not calibrated,23.0,138,MEDIUM
+2026-10-30 09:03:03,bed,48.3%,Not calibrated,43.0,110,LOW
+2026-10-30 09:03:04,person,92.9%,Not calibrated,43.0,75,LOW
+2026-10-30 09:03:05,cake,46.4%,Not calibrated,270.0,52,LOW
+2026-10-30 09:03:06,bed,48.7%,Not calibrated,Unavailable,36,UNKNOWN
+2026-10-30 09:03:07,person,93.9%,Not calibrated,108.0,21,LOW
+2026-10-30 09:03:08,cake,48.4%,Not calibrated,Unavailable,44,UNKNOWN
+2026-10-30 09:03:09,bed,45.2%,Not calibrated,270.0,57,LOW
+2026-10-30 09:03:10,person,93.1%,Not calibrated,41.0,89,LOW
+2026-10-30 09:03:11,cake,49.6%,Not calibrated,50.0,125,LOW
+2026-10-30 09:03:12,bed,47.2%,Not calibrated,24.0,147,MEDIUM
+2026-10-30 09:03:13,person,93.3%,Not calibrated,17.0,151,HIGH
+2026-10-30 09:03:14,cake,46.0%,Not calibrated,56.0,114,LOW
+2026-10-30 09:03:16,person,93.8%,Not calibrated,43.0,64,LOW
+2026-10-30 09:03:16,bed,47.3%,Not calibrated,270.0,56,LOW
+2026-10-30 09:03:19,person,94.3%,Not calibrated,Unavailable,30,UNKNOWN
+2026-10-30 09:03:20,cake,48.2%,Not calibrated,Unavailable,36,UNKNOWN
+2026-10-30 09:03:22,person,94.2%,Not calibrated,37.0,104,MEDIUM
+2026-10-30 09:03:25,person,94.2%,Not calibrated,57.0,138,LOW
+2026-10-30 09:03:28,bed,51.0%,Not calibrated,270.0,65,LOW
+2026-10-30 09:03:29,person,94.7%,Not calibrated,266.0,55,LOW
+2026-10-30 09:03:31,bed,49.1%,Not calibrated,Unavailable,31,UNKNOWN
+2026-10-30 09:03:32,person,93.8%,Not calibrated,Unavailable,35,UNKNOWN
+2026-10-30 09:03:34,bed,54.9%,Not calibrated,31.0,101,MEDIUM
+2026-10-30 09:03:35,person,95.1%,Not calibrated,39.0,105,MEDIUM
+2026-10-30 09:03:38,person,94.2%,Not calibrated,48.0,136,LOW
+2026-10-30 09:03:38,cake,51.1%,Not calibrated,29.0,121,MEDIUM
+2026-10-30 09:03:40,bed,50.4%,Not calibrated,48.0,75,LOW
+2026-10-30 09:03:41,person,94.5%,Not calibrated,270.0,54,LOW
+2026-10-30 09:03:44,person,94.3%,Not calibrated,Unavailable,37,UNKNOWN
+2026-10-30 09:03:45,cake,55.5%,Not calibrated,Unavailable,49,UNKNOWN
+2026-10-30 09:03:45,bed,46.7%,Not calibrated,270.0,61,LOW
+2026-10-30 09:03:47,person,95.1%,Not calibrated,37.0,109,MEDIUM
+2026-10-30 09:03:49,bed,49.0%,Not calibrated,48.0,163,LOW
+2026-10-30 09:03:50,cake,49.5%,Not calibrated,64.0,143,LOW
+2026-10-30 09:03:50,person,93.8%,Not calibrated,50.0,132,LOW
+2026-10-30 09:03:53,cake,55.2%,Not calibrated,269.0,58,LOW
+2026-10-30 09:03:53,person,94.2%,Not calibrated,269.0,51,LOW
+2026-10-30 09:03:56,bed,51.2%,Not calibrated,Unavailable,30,UNKNOWN
+2026-10-30 09:03:56,cake,46.6%,Not calibrated,Unavailable,36,UNKNOWN
+2026-10-30 09:03:56,person,94.4%,Not calibrated,270.0,42,LOW
+2026-10-30 09:03:59,cake,51.0%,Not calibrated,40.0,110,MEDIUM
+2026-10-30 09:03:59,person,94.1%,Not calibrated,40.0,120,MEDIUM
+2026-10-30 09:04:03,person,94.2%,Not calibrated,56.0,123,LOW
+2026-10-30 09:04:03,bed,54.7%,Not calibrated,56.0,123,LOW
+2026-10-30 09:04:04,cake,48.9%,Not calibrated,41.0,74,LOW
+2026-10-30 09:04:06,person,94.2%,Not calibrated,269.0,45,LOW
+2026-10-30 09:04:06,bed,45.1%,Not calibrated,Unavailable,36,UNKNOWN
+2026-10-30 09:04:08,cake,53.5%,Not calibrated,Unavailable,25,UNKNOWN
+2026-10-30 09:04:09,person,93.8%,Not calibrated,270.0,47,LOW
+2026-10-30 09:04:11,cake,52.1%,Not calibrated,42.0,97,LOW
+2026-10-30 09:04:11,bed,59.1%,Not calibrated,45.0,102,LOW
+2026-10-30 09:04:12,person,93.8%,Not calibrated,43.0,129,LOW
+2026-10-30 09:04:14,cake,62.7%,Not calibrated,17.0,147,HIGH
+2026-10-30 09:04:14,bed,50.3%,Not calibrated,16.0,136,HIGH
+2026-10-30 09:04:15,person,93.4%,Not calibrated,19.0,114,HIGH
+2026-10-30 09:04:17,cake,55.5%,Not calibrated,42.0,58,LOW
+2026-10-30 09:04:18,bed,52.8%,Not calibrated,269.0,43,LOW
+2026-10-30 09:04:18,person,93.1%,Not calibrated,Unavailable,37,UNKNOWN
+2026-10-30 09:04:42,person,94.1%,46.0,Not measurable from single webcam,120,LOW
+2026-10-30 09:04:42,bed,64.5%,46.0,Not measurable from single webcam,120,LOW
+2026-10-30 09:04:45,cake,47.1%,Unavailable,Not measurable from single webcam,41,UNKNOWN
+2026-10-30 09:04:45,person,92.8%,Unavailable,Not measurable from single webcam,38,UNKNOWN
+2026-10-30 09:04:45,bed,55.2%,Unavailable,Not measurable from single webcam,38,UNKNOWN
+2026-10-30 09:04:48,person,93.2%,50.0,Not measurable from single webcam,53,LOW
+2026-10-30 09:04:48,cake,53.3%,50.0,Not measurable from single webcam,53,LOW
+2026-10-30 09:04:48,bed,46.6%,49.0,Not measurable from single webcam,56,LOW
+2026-10-30 09:04:51,person,93.6%,65.0,Not measurable from single webcam,139,LOW
+2026-10-30 09:04:51,cake,52.5%,65.0,Not measurable from single webcam,139,LOW
+2026-10-30 09:04:51,bed,60.6%,50.0,Not measurable from single webcam,143,LOW
+2026-10-30 09:04:54,person,93.2%,45.0,Not measurable from single webcam,102,LOW
+2026-10-30 09:04:54,bed,50.8%,45.0,Not measurable from single webcam,94,LOW
+2026-10-30 09:04:57,person,93.5%,Unavailable,Not measurable from single webcam,31,UNKNOWN
+2026-10-30 09:04:57,cake,45.4%,Unavailable,Not measurable from single webcam,26,UNKNOWN
+2026-10-30 09:04:58,bed,61.0%,110.0,Not measurable from single webcam,23,LOW
+2026-10-30 09:05:00,person,93.2%,43.0,Not measurable from single webcam,64,LOW
+2026-10-30 09:05:01,bed,48.5%,42.0,Not measurable from single webcam,78,LOW
+2026-10-30 09:05:02,cake,47.2%,56.0,Not measurable from single webcam,124,LOW
+2026-10-30 09:05:03,person,93.4%,17.0,Not measurable from single webcam,149,HIGH
+2026-10-30 09:05:05,cake,56.0%,43.0,Not measurable from single webcam,119,LOW
+2026-10-30 09:05:06,bed,46.7%,46.0,Not measurable from single webcam,108,LOW
+2026-10-30 09:05:06,person,93.5%,42.0,Not measurable from single webcam,93,LOW
+2026-10-30 09:05:08,cake,49.2%,Unavailable,Not measurable from single webcam,43,UNKNOWN
+2026-10-30 09:05:09,person,93.3%,Unavailable,Not measurable from single webcam,26,UNKNOWN
+2026-10-30 09:05:09,bed,51.4%,Unavailable,Not measurable from single webcam,23,UNKNOWN
+2026-10-30 09:05:29,person,93.6%,Not calibrated,63.0,161,LOW
+2026-10-30 09:05:30,bed,52.9%,Not calibrated,58.0,156,LOW
+2026-10-30 09:05:32,person,93.8%,Not calibrated,40.0,82,MEDIUM
+2026-10-30 09:05:34,bed,49.6%,Not calibrated,269.0,55,LOW
+2026-10-30 09:05:35,person,90.9%,Not calibrated,98.0,17,LOW
+2026-10-30 09:05:37,cake,49.8%,Not calibrated,30.0,64,MEDIUM
+2026-10-30 09:05:38,bed,53.9%,Not calibrated,52.0,97,LOW
+2026-10-30 09:05:39,person,94.5%,Not calibrated,49.0,100,LOW
+2026-10-30 09:05:42,bed,67.5%,Not calibrated,50.0,149,LOW
+2026-10-30 09:05:42,person,94.3%,Not calibrated,61.0,145,LOW
+2026-10-30 09:05:45,bed,61.9%,Not calibrated,48.0,64,LOW
+2026-10-30 09:05:45,person,94.1%,Not calibrated,50.0,60,LOW
+2026-10-30 09:05:48,bed,53.3%,Not calibrated,Unavailable,32,UNKNOWN
+2026-10-30 09:05:48,person,93.9%,Not calibrated,Unavailable,35,UNKNOWN
+2026-10-30 09:05:51,bed,45.9%,Not calibrated,50.0,110,LOW
+2026-10-30 09:05:51,person,93.6%,Not calibrated,50.0,114,LOW
+2026-10-30 09:05:54,bed,60.2%,Not calibrated,65.0,137,LOW
+2026-10-30 09:05:54,person,94.0%,Not calibrated,56.0,133,LOW
+2026-10-30 09:05:54,cake,45.4%,Not calibrated,56.0,133,LOW
+2026-10-30 09:05:57,bed,62.9%,Not calibrated,270.0,53,LOW
+2026-10-30 09:05:57,person,94.2%,Not calibrated,270.0,49,LOW
+2026-10-30 09:05:58,cake,45.2%,Not calibrated,Unavailable,22,UNKNOWN
+2026-10-30 09:06:00,bed,58.5%,Not calibrated,Unavailable,38,UNKNOWN
+2026-10-30 09:06:00,person,94.4%,Not calibrated,Unavailable,42,UNKNOWN
+2026-10-30 09:06:02,cake,47.9%,Not calibrated,56.0,78,LOW
+2026-10-30 09:06:03,bed,56.4%,Not calibrated,48.0,117,LOW
+2026-10-30 09:06:03,person,94.1%,Not calibrated,19.0,122,HIGH
+2026-10-30 09:06:06,cake,54.0%,Not calibrated,20.0,140,HIGH
+2026-10-30 09:06:06,bed,54.2%,Not calibrated,20.0,123,HIGH
+2026-10-30 09:06:06,person,94.4%,Not calibrated,50.0,118,LOW
+2026-10-30 09:06:09,cake,62.2%,Not calibrated,271.0,55,LOW
+2026-10-30 09:06:09,bed,67.8%,Not calibrated,Unavailable,45,UNKNOWN
+2026-10-30 09:06:09,person,94.3%,Not calibrated,Unavailable,42,UNKNOWN
+2026-10-30 09:06:12,cake,52.9%,Not calibrated,262.0,38,LOW
+2026-10-30 09:06:12,bed,66.3%,Not calibrated,271.0,46,LOW
+2026-10-30 09:06:12,person,94.5%,Not calibrated,270.0,50,LOW
+2026-10-30 09:06:15,cake,49.8%,Not calibrated,54.0,117,LOW
+2026-10-30 09:06:15,bed,64.7%,Not calibrated,50.0,122,LOW
+2026-10-30 09:06:15,person,94.5%,Not calibrated,20.0,127,HIGH
+2026-10-30 09:06:18,cake,59.8%,Not calibrated,19.0,126,HIGH
+2026-10-30 09:06:18,bed,65.7%,Not calibrated,19.0,120,HIGH
+2026-10-30 09:06:19,person,94.0%,Not calibrated,49.0,115,LOW
+2026-10-30 09:06:21,cake,61.8%,Not calibrated,Unavailable,47,UNKNOWN
+2026-10-30 09:06:21,bed,62.8%,Not calibrated,Unavailable,43,UNKNOWN
+2026-10-30 09:06:22,person,94.5%,Not calibrated,Unavailable,40,UNKNOWN
+2026-10-30 09:06:24,bed,48.0%,Not calibrated,Unavailable,46,UNKNOWN
+2026-10-30 09:06:25,person,94.0%,Not calibrated,Unavailable,49,UNKNOWN
+2026-10-30 09:06:25,cake,50.9%,Not calibrated,270.0,62,LOW
+2026-10-30 09:06:27,bed,65.8%,Not calibrated,17.0,121,HIGH
+2026-10-30 09:06:28,person,94.1%,Not calibrated,17.0,130,HIGH
+2026-10-30 09:06:28,cake,45.9%,Not calibrated,17.0,148,HIGH
+2026-10-30 09:06:29,cat,45.8%,Not calibrated,49.0,152,LOW
+2026-10-30 09:06:30,bed,55.4%,Not calibrated,50.0,122,LOW
+2026-10-30 09:06:31,person,93.8%,Not calibrated,50.0,116,LOW
+2026-10-30 09:06:32,cake,52.4%,Not calibrated,15.0,79,HIGH
+2026-10-30 09:06:34,bed,62.3%,Not calibrated,16.0,38,HIGH
+2026-10-30 09:06:34,person,93.6%,Not calibrated,261.0,36,LOW
+2026-10-30 09:06:37,bed,59.2%,Not calibrated,271.0,57,LOW
+2026-10-30 09:06:37,person,93.8%,Not calibrated,305.0,59,LOW
+2026-10-30 09:06:37,cake,49.7%,Not calibrated,305.0,59,LOW
+2026-10-30 09:06:40,person,93.5%,Not calibrated,65.0,140,LOW
+2026-10-30 09:06:40,bed,54.4%,Not calibrated,65.0,140,LOW
+2026-10-30 09:06:41,cake,49.0%,Not calibrated,64.0,143,LOW
+2026-10-30 09:06:43,person,93.8%,Not calibrated,52.0,105,LOW
+2026-10-30 09:06:43,bed,66.4%,Not calibrated,52.0,105,LOW
+2026-10-30 09:06:46,person,93.6%,Not calibrated,Unavailable,34,UNKNOWN
+2026-10-30 09:06:46,bed,56.0%,Not calibrated,Unavailable,34,UNKNOWN
+2026-10-30 09:09:10,person,94.2%,Not calibrated,29.0,111,MEDIUM
+2026-10-30 09:09:10,bed,67.1%,Not calibrated,45.0,96,LOW
+2026-10-30 09:09:11,cake,58.5%,Not calibrated,11.0,81,HIGH
+2026-10-30 09:09:13,person,93.9%,Not calibrated,Unavailable,35,UNKNOWN
+2026-10-30 09:09:13,bed,57.2%,Not calibrated,110.0,23,LOW
+2026-10-30 09:09:16,person,93.2%,Not calibrated,37.0,58,MEDIUM
+2026-10-30 09:09:19,person,92.7%,Not calibrated,26.0,145,MEDIUM
+2026-10-30 09:09:20,bed,57.0%,Not calibrated,16.0,137,HIGH
+2026-10-30 09:09:22,person,94.3%,Not calibrated,40.0,98,MEDIUM
+2026-10-30 09:09:23,cake,48.3%,Not calibrated,40.0,65,MEDIUM
+2026-10-30 09:09:24,bed,57.5%,Not calibrated,264.0,41,LOW
